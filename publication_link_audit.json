@@ -1875,7 +1875,7 @@
       "pdf_sha256": null
     }
   ],
-  "metadata_checked_at": "2026-11-01",
+  "metadata_checked_at": "2026-12-01",
   "metadata_updates": [
     {
       "doi": "10.1021/acsenergylett.6c02530",
@@ -2030,6 +2030,22 @@
       "source": "https://www.sciencedirect.com/science/article/abs/pii/S240582972600797X",
       "supporting_source": "https://api.crossref.org/works/10.1016/j.ensm.2026.105665",
       "status": "Final volume and pages/article number verified against publisher PDF; original PDF added."
+    },
+    {
+      "doi": "10.1016/j.ensm.2020.02.025",
+      "citation": "Energy Storage Materials, 27, 342–351 (2020)",
+      "checked_at": "2026-12-01",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2405829720300738",
+      "supporting_source": "https://api.crossref.org/works/10.1016/j.ensm.2020.02.025",
+      "status": "Final publisher PDF first page verified (repository dist/assets/papers/2020-76c3f8a26009.pdf); incorrect volume/pages corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202108790",
+      "citation": "Advanced Functional Materials, 32(13), 2108790 (2022)",
+      "checked_at": "2026-12-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202108790",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202108790",
+      "status": "Publisher article page and Crossref print date verified; citation year corrected to 2022, matching existing 2022 archive classification; issue added."
     }
   ],
   "academic_service_sources": [
@@ -2110,6 +2126,109 @@
         "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content"
       ],
       "scholar": "429 Too Many Requests. Metrics and all verification dates unchanged; full profile enumeration unavailable."
+    },
+    {
+      "checked_at": "2026-12-01",
+      "scope": "All 167 website records inspected (22 current plus 145 archive); no normalized DOI or title duplicates. content.json publications mirror excluded from count. 159 explicit distinct DOI records queried through Crossref; 87 returned metadata; 72 requests failed and their existing metadata retained. DOI-less records retained. Accepted binder paper has no verified official article page or assigned bibliographic details.",
+      "crossref_verified": 87,
+      "crossref_unverified_dois": [
+        "10.1016/j.ensm.2026.105665",
+        "10.1021/acsenergylett.6c02530",
+        "10.1002/advs.76228",
+        "10.1016/j.ensm.2026.105167",
+        "10.1002/aenm.202506130",
+        "10.1021/acsenergylett.5c03923",
+        "10.1002/aenm.202504664",
+        "10.1002/eem2.70156",
+        "10.1002/adfm.202511385",
+        "10.1149/1.3138705",
+        "10.1021/nn900062q",
+        "10.1021/cm903616d",
+        "10.1039/b922133f",
+        "10.1149/2.065201jes",
+        "10.1021/cm201305z",
+        "10.1021/cm4013816",
+        "10.1002/aenm.201400622",
+        "10.1002/adfm.201400561",
+        "10.1039/c4ee03215b",
+        "10.1002/aenm.201502147",
+        "10.1021/acs.chemmater.6b04557",
+        "10.1016/j.materresbull.2017.04.047",
+        "10.1021/acsami.7b13128",
+        "10.1021/acs.chemmater.8b02679",
+        "10.1016/j.jpowsour.2017.11.018",
+        "10.1039/c8ta06238b",
+        "10.1002/aenm.201702646",
+        "10.1002/aenm.201901181",
+        "10.1002/adfm.201901912",
+        "10.1016/j.nanoen.2019.02.042",
+        "10.1149/2.1201904jes",
+        "10.1002/aenm.201803346",
+        "10.1002/aenm.202001595",
+        "10.1016/j.nanoen.2020.105175",
+        "10.1002/aenm.202000521",
+        "10.1002/aenm.201903605",
+        "10.1021/acssuschemeng.9b04944",
+        "10.1002/aenm.202102311",
+        "10.1021/acsami.1c00848",
+        "10.1021/acsami.1c00974",
+        "10.1039/d1ta01602d",
+        "10.1007/s42823-020-00163-9",
+        "10.1021/acsenergylett.2c01514",
+        "10.1039/d2ta02167f",
+        "10.31613/ceramist.2022.25.1.04",
+        "10.1002/eem2.12187",
+        "10.1016/j.ensm.2023.103048",
+        "10.1016/j.ensm.2023.102952",
+        "10.1039/d3ta03283c",
+        "10.1007/s10570-023-05325-2",
+        "10.1016/j.jechem.2023.06.009",
+        "10.1002/batt.202200486",
+        "10.1016/j.ensm.2023.01.003",
+        "10.1016/j.cej.2022.138883",
+        "10.1002/adfm.202410866",
+        "10.1002/aenm.202402412",
+        "10.1021/acsenergylett.4c00490",
+        "10.1016/j.ensm.2024.103291",
+        "10.1002/cey2.587",
+        "10.1002/cey2.549",
+        "10.1002/cey2.472",
+        "10.1002/cey2.454",
+        "10.1039/d3ta06867f",
+        "10.1002/idm2.70024",
+        "10.1016/j.ensm.2025.104570",
+        "10.1002/smll.202507292",
+        "10.1021/acsenergylett.5c02563",
+        "10.1016/j.jechem.2025.06.019",
+        "10.1002/adma.202501021",
+        "10.1016/j.mser.2025.100970",
+        "10.1002/adfm.202424880",
+        "10.1002/aenm.202404193"
+      ],
+      "unresolved_accepted_titles": [
+        "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content"
+      ],
+      "publisher_rechecks": [
+        {
+          "doi": "10.1002/advs.77287",
+          "citation": "Advanced Science, 13(62), e77287 (2026)",
+          "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77287",
+          "status": "Existing final volume/issue/article number confirmed; unchanged."
+        },
+        {
+          "doi": "10.1002/advs.77293",
+          "citation": "Advanced Science, 13(62), e77293 (2026)",
+          "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77293",
+          "status": "Existing final volume/issue/article number confirmed; unchanged."
+        },
+        {
+          "doi": "10.1002/aenm.202504664",
+          "citation": "Advanced Energy Materials, 16(42), e04664 (2026)",
+          "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202504664",
+          "status": "Existing final volume/issue/article number confirmed; unchanged."
+        }
+      ],
+      "scholar": "Direct .co.kr and .com profile requests returned HTTP 403. All-period citations 11151, h-index 56, i10-index 132 and their 2026-11-01 user-screenshot verification dates retained. Website count verified as 167 on 2026-12-01."
     }
   ]
 }

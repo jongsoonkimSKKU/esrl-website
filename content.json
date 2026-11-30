@@ -1823,14 +1823,17 @@
         "title": "An Optimized Approach Toward High Energy Density Cathode Material for K-Ion Batteries",
         "url": "https://doi.org/10.1016/j.ensm.2020.02.025",
         "authors": "JU Choi, YJ Park, JH Jo, YH Jung, DC Ahn, TY Jeon, KS Lee, HS Kim, SS Lee, J Kim*, ST Myung",
-        "citation": "Energy Storage Materials, 25, 714-723 (2020)",
+        "citation": "Energy Storage Materials, 27, 342–351 (2020)",
         "note": "",
         "year": "2020",
         "doi": "10.1016/j.ensm.2020.02.025",
         "pdf_url": "/assets/papers/2020-76c3f8a26009.pdf",
         "lab_author_indices": [
           9
-        ]
+        ],
+        "volume": "27",
+        "pages": "342–351",
+        "status": "published"
       },
       {
         "number": 5,
@@ -2314,14 +2317,19 @@
         "title": "Unveiling the role of transition-metal ion in the thermal degradation of layered Ni–Co–Mn cathodes for lithium rechargeable batteries",
         "url": "https://doi.org/10.1002/adfm.202108790",
         "authors": "S.-K. Jung, H. Kim, S. H. Song, S. Lee, J. Kim, K. Kang",
-        "citation": "Advanced Functional Materials, 32, 2108790 (2021)",
+        "citation": "Advanced Functional Materials, 32(13), 2108790 (2022)",
         "note": "",
         "year": "2022",
         "doi": "10.1002/adfm.202108790",
         "pdf_url": "/assets/papers/2022-89a141a007c6.pdf",
         "lab_author_indices": [
           4
-        ]
+        ],
+        "volume": "32",
+        "issue": "13",
+        "pages": "2108790",
+        "article_number": "2108790",
+        "status": "published"
       },
       {
         "number": 1,

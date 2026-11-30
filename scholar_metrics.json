@@ -1,13 +1,13 @@
 {
-  "publications": 166,
+  "publications": 167,
   "citations": 11151,
   "h_index": 56,
   "i10_index": 132,
   "checked_at": "2026-11-01",
-  "publications_checked_at": "2026-11-01",
+  "publications_checked_at": "2026-12-01",
   "i10_index_checked_at": "2026-11-01",
   "source": "https://scholar.google.co.kr/citations?user=bTPbWeIAAAAJ&hl=en",
-  "verification": "Citations, h-index, and i10-index: All-period values from the Google Scholar screenshot supplied by the user on 2026-11-01. Publication count: 166 unique website records verified on 2026-11-01; user requested website records as the publication-count source.",
+  "verification": "Citations, h-index, and i10-index: All-period values from the Google Scholar screenshot supplied by the user on 2026-11-01. Direct profile re-verification on 2026-12-01 returned HTTP 403; existing values and Scholar verification dates retained. Publication count: 167 unique website records (publications.json plus content.json publication_archive), with no normalized DOI or title duplicates, counted on 2026-12-01.",
   "i10_index_verification": "All-period i10-index from the Google Scholar screenshot supplied by the user on 2026-11-01.",
   "publications_source": "Website publication list: publications.json plus content.json publication_archive. Display count is recalculated from these records on each build."
 }
