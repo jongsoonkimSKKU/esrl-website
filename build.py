@@ -344,7 +344,6 @@ def support_section():
 def research_impact(surface):
  count=SITE_PUBLICATION_COUNT
  out=f'<section class="research-impact research-impact-{surface}" aria-label="Research impact · 연구 성과"><div class="wrap"><div class="impact-grid"><a href="/publications/"><strong>{count:,}</strong><span>논문 총수 · Publications</span></a><a href="{SCHOLAR}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS["citations"]:,}</strong><span>총인용수 · Citations</span></a><a href="{SCHOLAR}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS["h_index"]}</strong><span>h-index · Google Scholar</span></a><a href="{SCHOLAR}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS["i10_index"]}</strong><span>i10-index · Google Scholar</span></a></div><p class="metrics-date">{metrics_dates()}</p>'
- if surface=='join':out+='<p class="alumni-careers" lang="ko">졸업생 주요 진로: LG에너지솔루션, 삼성SDI</p>'
  return out+'</div></section>'
 
 def application_section():
