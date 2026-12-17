@@ -77,9 +77,11 @@ def category_top(category):
  return 100*category['rank']/category['total'] if 'rank' in category else category['top_percent']
 def category_rank(category):
  return f"{category['rank']}/{category['total']} journals" if 'rank' in category else f"JCR Top {category_top(category):.2f}%"+(f" · {category['total']} journals" if category.get('total') else '')
+def journal_metric_year(paper_year):
+ return min(int(paper_year)-1,int(JOURNAL_METRICS['latest_metric_year']))
 def publication_impact(p):
  journal=JOURNAL_METRICS['journals'].get(journal_key(p['citation'].split(',')[0]),{})
- value=journal.get('years',{}).get(str(int(p['year'])-1),{}).get('impact_factor')
+ value=journal.get('years',{}).get(str(journal_metric_year(p['year'])),{}).get('impact_factor')
  if value is None:return None
  impact=Decimal(f'{float(value):.1f}')
  return impact if impact.is_finite() and impact>=0 else None
@@ -89,14 +91,20 @@ def publication_impact_summary(papers,label):
  total_text=f'{total:,.1f}' if impacts else '—'
  average_text=f'{(total/len(impacts)).quantize(Decimal("0.01"),rounding=ROUND_HALF_UP):.2f}' if impacts else '—'
  scope='전체 연도' if label=='All' else label+'년'
- basis=str(int(label)-1)+'년 IF' if re.fullmatch(r'\d{4}',label) else '논문 게재연도의 전년도 IF'
+ if re.fullmatch(r'\d{4}',label):
+  metric_year=journal_metric_year(label)
+  basis=f'{metric_year}년 IF'+(f' (임시 · {int(label)-1}년 IF 공고 전)' if metric_year<int(label)-1 else '')
+ else:
+  basis='논문 게재연도의 전년도 IF'+(' · 미공고 연도는 최신 공고 IF 임시 적용' if any(journal_metric_year(p['year'])<int(p['year'])-1 for p in papers) else '')
  missing=len(impacts)!=len(papers)
  note=scope+(' 논문 기준 · ' if label=='All' else ' 전체 논문 기준 · ')+basis+(' · IF가 확인된 논문만 집계' if missing else '')
  return '<div class="publication-impact" role="group" aria-label="IF statistics · IF 집계"><span>IF 합계 <strong data-if-sum>'+total_text+'</strong></span><span>평균 IF <strong data-if-average>'+average_text+'</strong></span><small data-if-coverage'+('' if missing else ' hidden')+f'>IF 확인 {len(impacts)} / {len(papers)}편</small></div><p class="publication-impact-note" data-if-scope>'+e(note)+'</p>'
 def journal_metrics(p):
  name=p['citation'].split(',')[0]
  journal=JOURNAL_METRICS['journals'].get(journal_key(name),{})
- year=int(p['year'])-1
+ target_year=int(p['year'])-1
+ year=journal_metric_year(p['year'])
+ provisional=year<target_year
  metric=journal.get('years',{}).get(str(year))
  if not metric:return ''
  categories=sorted(metric.get('categories',[]),key=lambda c:(category_top(c),c['category']))
@@ -106,9 +114,12 @@ def journal_metrics(p):
   best=categories[0];top=category_top(best)
   badges.append(f'<span class="journal-top">JCR Top <strong>{top:.2f}%</strong></span>')
  if not badges:return ''
- badges.append(f'<span class="journal-metric-year">{year} metrics</span>')
+ badges.append(f'<span class="journal-metric-year">{year} metrics'+(' · 임시 / Provisional' if provisional else '')+'</span>')
  out='<details class="journal-metrics"><summary>'+''.join(badges)+'<span class="journal-metric-toggle">Details · 지표 정보</span></summary><div class="journal-metric-detail">'
- out+=f'<p lang="ko">논문 게재연도({p["year"]})의 전년도인 {year}년 IF·JCR 지표를 표시합니다.</p>'
+ if provisional:
+  out+=f'<p lang="ko">{p["year"]}년 논문의 기준인 {target_year}년 IF·JCR 공고 전까지 최신 공고 지표인 {year}년 값을 임시 적용합니다.</p><p lang="en">{year} metrics are used provisionally until {target_year} metrics are released.</p>'
+ else:
+  out+=f'<p lang="ko">논문 게재연도({p["year"]})의 전년도인 {year}년 IF·JCR 지표를 표시합니다.</p>'
  if categories:
   out+='<p><strong>Best-ranked category · 최상위 분야</strong><br>'+e(best['category'])+f' · {category_rank(best)}</p>'
   out+='<ul>'+''.join(f'<li><span>{e(c["category"])}</span><span>{category_rank(c)}'+(f' · Top {category_top(c):.2f}%' if 'rank' in c else '')+'</span></li>' for c in categories)+'</ul>'
@@ -173,8 +184,8 @@ def publication_library(papers,label):
  out='<section class="section publication-library"><div class="wrap">'+nav
  if label=='All':
   out+=f'''<div class="publication-metrics"><a href="/publications/"><strong>{SITE_PUBLICATION_COUNT:,}</strong><span>논문 총수 · Publications</span></a><a href="{e(SCHOLAR)}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS['citations']:,}</strong><span>총인용수 · Citations</span></a><a href="{e(SCHOLAR)}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS['h_index']}</strong><span>h-index · Google Scholar</span></a><a href="{e(SCHOLAR)}" target="_blank" rel="noopener noreferrer"><strong>{SCHOLAR_METRICS['i10_index']}</strong><span>i10-index · Google Scholar</span></a></div><p class="metrics-date">{metrics_dates()} · <a href="{e(SCHOLAR)}" target="_blank" rel="noopener noreferrer">View profile ↗</a></p>'''
- out+='''<details class="journal-metrics-guide"><summary>About IF &amp; JCR · 지표 기준</summary><p lang="ko">IF와 JCR 순위는 모든 논문에 대해 게재연도의 전년도 저널 지표를 사용합니다. 예를 들어 2026년 논문에는 2025년, 2025년 논문에는 2024년 지표를 표시합니다. JCR 상위 %는 (분야 내 순위 ÷ 해당 분야 저널 수) × 100으로 계산하며, 여러 분야 중 가장 낮은 값을 표시합니다. IF는 소수 첫째 자리로 통일하며, 근거 자료를 확보한 항목만 표시합니다.</p><p>All papers use journal metrics from the year before publication: 2026 papers use 2025 metrics, and 2025 papers use 2024 metrics. JCR Top % is rank divided by category size × 100, using the lowest value across categories. IF values are shown to one decimal place. Sources and categories are available within each record.</p></details>'''
- out+='<div class="publication-controls" data-library data-if-year-label="'+e(label)+'"><div class="publication-layout"><aside class="publication-sidebar"><span class="eyebrow">Explore the evidence<br><span lang="ko">연구 성과 찾아보기</span></span><div class="pub-filters"><label>SEARCH · 검색<input type="search" data-search placeholder="Title, author, journal, keyword · 제목, 저자, 학술지, 키워드" autocomplete="off"></label><label>YEAR · 연도<select data-year><option value="">All years · 전체</option>'+''.join(f'<option>{y}</option>' for y in years)+'</select></label><label>JOURNAL · 학술지<select data-journal><option value="">All journals · 전체</option>'+''.join(f'<option>{e(j)}</option>' for j in journals)+'</select></label></div><div class="keyword-filters" aria-label="Research keyword filters · 연구 키워드 필터">'
+ out+='''<details class="journal-metrics-guide"><summary>About IF &amp; JCR · 지표 기준</summary><p lang="ko">IF와 JCR 순위는 게재연도의 전년도 저널 지표를 사용합니다. 예를 들어 2026년 논문에는 2025년, 2025년 논문에는 2024년 지표를 표시합니다. 전년도 지표가 아직 공고되지 않은 경우 최신 공고 지표를 임시 적용하고 실제 지표 연도를 표시합니다. JCR 상위 %는 (분야 내 순위 ÷ 해당 분야 저널 수) × 100으로 계산하며, 여러 분야 중 가장 낮은 값을 표시합니다. IF는 소수 첫째 자리로 통일하며, 근거 자료를 확보한 항목만 표시합니다.</p><p>Papers use journal metrics from the year before publication: 2026 papers use 2025 metrics, and 2025 papers use 2024 metrics. If the target year's metrics have not been released, the latest released metrics are displayed provisionally with their actual year. JCR Top % is rank divided by category size × 100, using the lowest value across categories. IF values are shown to one decimal place. Sources and categories are available within each record.</p></details>'''
+ out+='<div class="publication-controls" data-library data-if-year-label="'+e(label)+'" data-if-latest-year="'+str(JOURNAL_METRICS['latest_metric_year'])+'"><div class="publication-layout"><aside class="publication-sidebar"><span class="eyebrow">Explore the evidence<br><span lang="ko">연구 성과 찾아보기</span></span><div class="pub-filters"><label>SEARCH · 검색<input type="search" data-search placeholder="Title, author, journal, keyword · 제목, 저자, 학술지, 키워드" autocomplete="off"></label><label>YEAR · 연도<select data-year><option value="">All years · 전체</option>'+''.join(f'<option>{y}</option>' for y in years)+'</select></label><label>JOURNAL · 학술지<select data-journal><option value="">All journals · 전체</option>'+''.join(f'<option>{e(j)}</option>' for j in journals)+'</select></label></div><div class="keyword-filters" aria-label="Research keyword filters · 연구 키워드 필터">'
  for key,name,pattern in KEYWORDS:out+=f'<button type="button" class="keyword-filter" data-keyword="{key}" aria-pressed="false">{name}</button>'
  out+='</div><p class="keyword-help" lang="ko">Calculation · 계산은 계산 연구를 포함한 2018년부터의 모든 논문과, 이전 연도 중 제목에 제일원리계산·계산·시뮬레이션이 명시된 논문을 표시합니다. 나머지 키워드는 제목을 기준으로 검색하며, Lithium/Li, Sodium/Na, Potassium/K, Zinc/Zn을 각각 함께 검색합니다. 여러 개를 선택하면 하나 이상에 해당하는 논문을 표시합니다.</p></aside><div class="publication-records"><div class="publication-results"><div class="publication-summary"><p role="status" aria-live="polite" data-result-count>'+str(len(papers))+' / '+str(len(papers))+' publications · 논문</p>'+publication_impact_summary(papers,label)+'</div><button type="button" data-reset>Reset filters · 초기화</button></div><p class="publication-legend"><strong>Bold · 굵은 이름</strong>: ESRL members &amp; alumni · 연구실 구성원·졸업생<br><span lang="ko">이름에 마우스를 올리거나 터치하면 한글·영문 전체 이름이 표시됩니다.</span><br>† / ‡ Equal contribution · * Corresponding author</p><p class="publication-empty" data-empty hidden>검색 결과가 없습니다. 검색어나 필터를 변경해 주세요.<br>No papers match these filters.</p><div class="publication-cards">'
  for i,p in enumerate(papers):
@@ -351,7 +362,7 @@ def application_section():
 
 def featured_impact(p):
  journal=JOURNAL_METRICS['journals'].get(journal_key(p['citation'].split(',')[0]),{})
- year=publication_year(p)-1
+ year=journal_metric_year(publication_year(p))
  return float(journal.get('years',{}).get(str(year),{}).get('impact_factor') or 0)
 
 def is_last_corresponding_author(p):

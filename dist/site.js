@@ -74,7 +74,10 @@ if(library){
   coverage.hidden=!missing;coverage.textContent=`IF 확인 ${impacts.length} / ${scopeCards.length}편`;
   const label=year.value||library.dataset.ifYearLabel;
   const scope=label==='All'?'전체 연도':`${label}년`;
-  const basis=/^\d{4}$/.test(label)?`${Number(label)-1}년 IF`:'논문 게재연도의 전년도 IF';
+  const latestMetricYear=Number(library.dataset.ifLatestYear);
+  const targetYear=Number(label)-1,metricYear=Math.min(targetYear,latestMetricYear);
+  const provisional=scopeCards.some(card=>Number(card.dataset.year)-1>latestMetricYear);
+  const basis=/^\d{4}$/.test(label)?`${metricYear}년 IF${metricYear<targetYear?` (임시 · ${targetYear}년 IF 공고 전)`:''}`:`논문 게재연도의 전년도 IF${provisional?' · 미공고 연도는 최신 공고 IF 임시 적용':''}`;
   library.querySelector('[data-if-scope]').textContent=`${scope}${label==='All'?' 논문':' 전체 논문'} 기준 · ${basis}${missing?' · IF가 확인된 논문만 집계':''}`;
  }
  function filter(){

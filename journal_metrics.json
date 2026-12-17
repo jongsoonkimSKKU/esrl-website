@@ -2,7 +2,7 @@
   "latest_metric_year": 2025,
   "checked_at": "2026-10-01",
   "method": {
-    "metric_year": "Publication year minus one, consistently applied to every publication.",
+    "metric_year": "Publication year minus one, capped at the latest released metric year until the target year's metrics are released. Display the actual metric year and mark provisional use.",
     "jcr_top_percent": "Minimum of rank / category journal count * 100 across JIF categories, or the explicitly published category Top % when ranks are not public. No masked ranks are reconstructed.",
     "impact_factor_precision": "One decimal place, matching the public historical dataset.",
     "sources": "Public journal-level records; publisher IF cross-checks are included where available. This is not an authenticated Clarivate export."
