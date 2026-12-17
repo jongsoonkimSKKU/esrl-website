@@ -2046,6 +2046,13 @@
       "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202108790",
       "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202108790",
       "status": "Publisher article page and Crossref print date verified; citation year corrected to 2022, matching existing 2022 archive classification; issue added."
+    },
+    {
+      "title": "Diamond-Derived Graphite with Flexible Li-ion Pathways for Fast-Charging Lithium-ion Batteries",
+      "citation": "Advanced Functional Materials, Accepted (2027)",
+      "checked_at": "2026-12-17",
+      "source": "User-provided manuscript title page and acceptance confirmation",
+      "status": "Added under planned 2027 publication year at user request. Four equal contributors; ESRL author identities verified from manuscript affiliation and lab roster. DOI, official article link, volume, issue, and article number are not yet provided."
     }
   ],
   "academic_service_sources": [

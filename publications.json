@@ -1,5 +1,21 @@
 [
   {
+    "title": "Diamond-Derived Graphite with Flexible Li-ion Pathways for Fast-Charging Lithium-ion Batteries",
+    "url": "",
+    "authors": "J. Park†, Y. Lee†, B. Ku†, J. H. Yeom†, S. Chae, A. Seo, S. Kim, J. Lim, J. Shin, J. H. Kim, S. Choi, S. Jang, J. W. Bae, J. Kim*, I. Nam, S. Park",
+    "citation": "Advanced Functional Materials, Accepted (2027)",
+    "year": "2027",
+    "status": "accepted",
+    "lab_author_indices": [
+      2,
+      13
+    ],
+    "lab_author_names": {
+      "2": "Bonyoung Ku",
+      "13": "Jongsoon Kim"
+    }
+  },
+  {
     "title": "Fast and reversible oxygen redox via delocalized TM–O hybridized hole states and local coordination flexibility in Mn-rich P2-type Na-layered cathodes",
     "url": "https://doi.org/10.1016/j.ensm.2026.105665",
     "authors": "M. Choi†, H. Kweon†, J. Ahn, B. Ku, S.-Y. Lee, J. Lee, H. Lee, S. Lim, T. Kim, L. Eom, H.-G. Jung, J. Kim*",
