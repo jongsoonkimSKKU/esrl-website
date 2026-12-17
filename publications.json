@@ -115,13 +115,15 @@
     "title": "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content",
     "url": "",
     "authors": "U. Jeong†, J. Choe†, J. Ahn†, J. Jang, J. Kwon, J.-K. Yoo, J. Yoon, M. J. Kang, J. H. Park, M.-H. Lee, J.-H. Choi, D. J. Kang, J. Kim*, J. M. Yuk, H.-G. Im",
-    "citation": "Nano-Micro Letters, Accepted (2026)",
+    "citation": "Nano-Micro Letters, Accepted (2027)",
     "featured": true,
     "lab_author_indices": [
       2,
       4,
       12
-    ]
+    ],
+    "year": "2027",
+    "status": "accepted"
   },
   {
     "title": "Stabilizing High-Voltage Operation in O3-Type Na-Layered Cathodes by Suppressing Distortion-Driven Fe Migration",
