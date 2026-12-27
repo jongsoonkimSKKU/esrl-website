@@ -2,13 +2,20 @@
   {
     "title": "Deliberately incomplete metallic coatings via facet-selective galvanic replacement for trimodal stabilization of zinc powder anodes",
     "url": "",
-    "authors": "Full author list pending",
+    "authors": "J. Shin, J. H. Kim, B. Ku, H. M. Lee, J. Park, J. H. Yeom, S. Choi, O. Kwon, J. Kang, S. Jang, H. Eom, J. Kim*, I. Nam",
     "citation": "Advanced Materials, Accepted (2027)",
     "year": "2027",
     "status": "accepted",
     "accepted_date": "2026-12-24",
-    "lab_author_indices": [],
-    "note": "Accepted December 24, 2026. Jongsoon Kim is a confirmed co-author. Full author list, DOI and final bibliographic details pending publication."
+    "lab_author_indices": [
+      2,
+      11
+    ],
+    "note": "Accepted December 24, 2026. Jongsoon Kim and Inho Nam are co-corresponding authors. DOI and final bibliographic details pending publication.",
+    "lab_author_names": {
+      "2": "Bonyoung Ku",
+      "11": "Jongsoon Kim"
+    }
   },
   {
     "title": "Diamond-Derived Graphite with Flexible Li-ion Pathways for Fast-Charging Lithium-ion Batteries",
