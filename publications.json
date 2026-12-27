@@ -18,12 +18,12 @@
     }
   },
   {
-    "title": "Diamond-Derived Graphite with Flexible Li-ion Pathways for Fast-Charging Lithium-ion Batteries",
-    "url": "",
+    "title": "Diamond-Derived Graphite with Flexible Li-Ion Pathways for Fast-Charging Lithium-Ion Batteries",
+    "url": "https://doi.org/10.1002/adfm.80447",
     "authors": "J. Park†, Y. Lee†, B. Ku†, J. H. Yeom†, S. Chae, A. Seo, S. Kim, J. Lim, J. Shin, J. H. Kim, S. Choi, S. Jang, J. W. Bae, J. Kim*, I. Nam, S. Park",
-    "citation": "Advanced Functional Materials, Accepted (2027)",
+    "citation": "Advanced Functional Materials, e80447 (2027, Early View)",
     "year": "2027",
-    "status": "accepted",
+    "status": "published",
     "lab_author_indices": [
       2,
       13
@@ -31,7 +31,14 @@
     "lab_author_names": {
       "2": "Bonyoung Ku",
       "13": "Jongsoon Kim"
-    }
+    },
+    "doi": "10.1002/adfm.80447",
+    "article_number": "e80447",
+    "pages": "e80447",
+    "accepted_date": "2026-12-15",
+    "published_online": "2026-12-24",
+    "publisher_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80447",
+    "note": "First published online December 24, 2026 (Early View). The 2027 publication year is provisional until the final volume and issue are assigned."
   },
   {
     "title": "Fast and reversible oxygen redox via delocalized TM–O hybridized hole states and local coordination flexibility in Mn-rich P2-type Na-layered cathodes",
