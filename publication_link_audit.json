@@ -2776,7 +2776,45 @@
         "latest_metric_year": 2025,
         "source": "https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808238546705-2026",
         "status": "Official 2026 JCR release on June 17, 2026 provides 2025 data; 2026 data is due in the 2027 release. No release of 2026 data verified as of January 1, 2027; retain provisional 2025 metrics for 2027 publications."
-      }
+      },
+      "mirror_synchronizations": [
+        {
+          "doi": null,
+          "title": "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content",
+          "previous_citation": "Nano-Micro Letters, Accepted (2026)",
+          "citation": "Nano-Micro Letters, Accepted (2027)",
+          "checked_at": "2027-01-01",
+          "source": "User-requested 2027 classification, primary publications.json record; no new publisher article page found.",
+          "status": "Synchronized stale duplicate content.json publications entry with authoritative current publications.json record. Mirror excluded from website count."
+        },
+        {
+          "doi": "10.1002/advs.77287",
+          "title": "Basal Plane Graphene Coated Zn Powder for High Performance Aqueous Zn Metal Batteries",
+          "previous_citation": "Advanced Science, e77287, Early View (2026)",
+          "citation": "Advanced Science, 13(62), e77287 (2026)",
+          "checked_at": "2027-01-01",
+          "source": "https://onlinelibrary.wiley.com/doi/10.1002/advs.77287?AllField=dens&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default",
+          "status": "Synchronized stale duplicate content.json publications entry with authoritative current publications.json record. Mirror excluded from website count."
+        },
+        {
+          "doi": "10.1002/advs.77293",
+          "title": "A Dispersant-Driven Carbon-Binder Domains Homogeneity in High-Energy-Density Electrodes for Lithium-Ion Batteries",
+          "previous_citation": "Advanced Science, e77293, Early View (2026)",
+          "citation": "Advanced Science, 13(62), e77293 (2026)",
+          "checked_at": "2027-01-01",
+          "source": "https://onlinelibrary.wiley.com/doi/10.1002/advs.77293?AllField=cyanide&ConceptID=15941&af=R&content=articlesChapters&mi=2or9o2m&target=default",
+          "status": "Synchronized stale duplicate content.json publications entry with authoritative current publications.json record. Mirror excluded from website count."
+        },
+        {
+          "doi": "10.1002/aenm.202504664",
+          "title": "From Materials to Systems: Challenges and Solutions for Fast-Charge/Discharge Na-Ion Batteries",
+          "previous_citation": "Advanced Energy Materials, e04664 (2026)",
+          "citation": "Advanced Energy Materials, 16(42), e04664 (2026)",
+          "checked_at": "2027-01-01",
+          "source": "https://onlinelibrary.wiley.com/doi/10.1002/aenm.202504664",
+          "status": "Synchronized stale duplicate content.json publications entry with authoritative current publications.json record. Mirror excluded from website count."
+        }
+      ]
     }
   ]
 }

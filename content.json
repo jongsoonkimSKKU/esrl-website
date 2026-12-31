@@ -150,13 +150,15 @@
       "title": "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content",
       "url": "",
       "authors": "U. Jeong†, J. Choe†, J. Ahn†, J. Jang, J. Kwon, J.-K. Yoo, J. Yoon, M. J. Kang, J. H. Park, M.-H. Lee, J.-H. Choi, D. J. Kang, J. Kim*, J. M. Yuk, H.-G. Im",
-      "citation": "Nano-Micro Letters, Accepted (2026)",
+      "citation": "Nano-Micro Letters, Accepted (2027)",
       "featured": true,
       "lab_author_indices": [
         2,
         4,
         12
-      ]
+      ],
+      "year": "2027",
+      "status": "accepted"
     },
     {
       "title": "Stabilizing High-Voltage Operation in O3-Type Na-Layered Cathodes by Suppressing Distortion-Driven Fe Migration",
@@ -187,23 +189,37 @@
       "title": "Basal Plane Graphene Coated Zn Powder for High Performance Aqueous Zn Metal Batteries",
       "url": "https://doi.org/10.1002/advs.77287",
       "authors": "D. Kim, D. Jeong, K. Kim, V.‐C. Ho, J. Kim, H.‐G. Jung, J. H. Kim, G. Jeong, J. Mun",
-      "citation": "Advanced Science, e77287, Early View (2026)",
+      "citation": "Advanced Science, 13(62), e77287 (2026)",
       "doi": "10.1002/advs.77287",
       "lab_author_indices": [
         4
-      ]
+      ],
+      "year": "2026",
+      "volume": "13",
+      "issue": "62",
+      "pages": "e77287",
+      "article_number": "e77287",
+      "status": "published",
+      "published_online": "2026-08-20"
     },
     {
       "title": "A Dispersant-Driven Carbon-Binder Domains Homogeneity in High-Energy-Density Electrodes for Lithium-Ion Batteries",
       "url": "https://doi.org/10.1002/advs.77293",
       "authors": "D.-S. Kwon, M. Y. Seo, J. Ahn†, Y.-J. Jeong, W. Ko, W. Shin, M. J. Kim, J. Lee, W.-Y. Jeon, J. Bang, M.-J. Choi, K. I. Kim, J. J. Eom, S. Y. Oh, J. Kim*, Y. J. Kim, J.-K. Yoo",
-      "citation": "Advanced Science, e77293, Early View (2026)",
+      "citation": "Advanced Science, 13(62), e77293 (2026)",
       "doi": "10.1002/advs.77293",
       "lab_author_indices": [
         2,
         4,
         14
-      ]
+      ],
+      "year": "2026",
+      "volume": "13",
+      "issue": "62",
+      "pages": "e77293",
+      "article_number": "e77293",
+      "status": "published",
+      "published_online": "2026-08-18"
     },
     {
       "title": "Threshold-Triggered Redox Modulation Maximizing Initial Na+ Extraction in Fe–Mn-Dominant P2-Type Na-Layered Cathodes",
@@ -382,7 +398,7 @@
       "title": "From Materials to Systems: Challenges and Solutions for Fast-Charge/Discharge Na-Ion Batteries",
       "url": "https://doi.org/10.1002/aenm.202504664",
       "authors": "B. Ku†, S. Park†, S. Hwang, S. Lim, W.-S. Yoon*, J. Kim*",
-      "citation": "Advanced Energy Materials, e04664 (2026)",
+      "citation": "Advanced Energy Materials, 16(42), e04664 (2026)",
       "doi": "10.1002/aenm.202504664",
       "year": "2026",
       "lab_author_indices": [
@@ -391,7 +407,11 @@
         2,
         3,
         5
-      ]
+      ],
+      "volume": "16",
+      "issue": "42",
+      "pages": "e04664",
+      "status": "published"
     },
     {
       "title": "Co-Free and Ni-Minimized Li- and Mn-Rich Layered Cathodes with Suppressed Structural Disordering for High-Performance and Cost-Effective LIBs",
