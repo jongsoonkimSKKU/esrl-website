@@ -1875,7 +1875,7 @@
       "pdf_sha256": null
     }
   ],
-  "metadata_checked_at": "2026-12-01",
+  "metadata_checked_at": "2027-01-01",
   "metadata_updates": [
     {
       "doi": "10.1021/acsenergylett.6c02530",
@@ -2060,6 +2060,454 @@
       "checked_at": "2026-12-24",
       "source": "Publisher acceptance confirmation and co-author notification; user requested website listing.",
       "status": "Added under provisional 2027 classification, following existing accepted-paper convention. Accepted December 24, 2026; Jongsoon Kim co-authorship confirmed. Full author order, DOI, volume, issue and article number not yet verified."
+    },
+    {
+      "doi": "10.1002/adma.201201601",
+      "citation": "Advanced Materials, 24(40), 5452-5456 (2012)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201201601",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adma.201201601",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsnano.9b05635",
+      "citation": "ACS Nano, 13(10), 11707-11716 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/doi/abs/10.1021/acsnano.9b05635",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsnano.9b05635",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.201901181",
+      "citation": "Advanced Energy Materials, 9(32), 1901181 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.201901181",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.201901181",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.201901912",
+      "citation": "Advanced Functional Materials, 29(28), 1901912 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201901912",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.201901912",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202001595",
+      "citation": "Advanced Energy Materials, 10(40), 2001595 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202001595",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202001111",
+      "citation": "Advanced Energy Materials, 10(24), 2001111 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202001111",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.202001111",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202000521",
+      "citation": "Advanced Energy Materials, 10(23), 2000521 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/aenm.202000521",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/smll.202001090",
+      "citation": "Small, 16(20), 2001090 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202001090",
+      "supporting_source": "https://api.crossref.org/works/10.1002/smll.202001090",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/smtd.201900847",
+      "citation": "Small Methods, 4(3), 1900847 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/smtd.201900847",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acssuschemeng.9b04944",
+      "citation": "ACS Sustainable Chemistry & Engineering, 8(1), 163-171 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/doi/10.1021/acssuschemeng.9b04944",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202102311",
+      "citation": "Advanced Energy Materials, 11(47), 2102311 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://www.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202102311",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.202102311",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsami.1c00848",
+      "citation": "ACS Applied Materials & Interfaces, 13(17), 19970–19982 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/aamick/issue/13/17",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsami.1c00848",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsami.1c00974",
+      "citation": "ACS Applied Materials & Interfaces, 13(15), 17978–17987 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c00974",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsami.1c00974",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsenergylett.2c01514",
+      "citation": "ACS Energy Letters, 7(10), 3293–3301 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/toc/aelccp/7/10",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsenergylett.2c01514",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202207094",
+      "citation": "Advanced Functional Materials, 32(47), 2207094 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202207094",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202207094",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202204354",
+      "citation": "Advanced Functional Materials, 32(36), 2204354 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/adfm.202204354?af=R",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202204354",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202103527",
+      "citation": "Advanced Energy Materials, 12(7), 2103527 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.202103527",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.202103527",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/eem2.12187",
+      "citation": "Energy & Environmental Materials, 5(2), 555-564 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/eem2.12187",
+      "supporting_source": "https://api.crossref.org/works/10.1002/eem2.12187",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202204353",
+      "citation": "Advanced Energy Materials, 13(22), 2204353 (2023)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202204353",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.202204353",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202410866",
+      "citation": "Advanced Functional Materials, 34(42), 2410866 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/adfm.202410866",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202410866",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202402412",
+      "citation": "Advanced Energy Materials, 14(42), 2402412 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202402412",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsenergylett.4c00490",
+      "citation": "ACS Energy Letters, 9(5), 2222−2230 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/toc/aelccp/9/5",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsenergylett.4c00490",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/cey2.587",
+      "citation": "Carbon Energy, 6(12), e587 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/cey2.587",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/cey2.472",
+      "citation": "Carbon Energy, 6(7), e472 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/cey2.472",
+      "supporting_source": "https://api.crossref.org/works/10.1002/cey2.472",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/cey2.454",
+      "citation": "Carbon Energy, 6(5), e454 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cey2.454",
+      "supporting_source": "https://api.crossref.org/works/10.1002/cey2.454",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202312401",
+      "citation": "Advanced Functional Materials, 34(14), 2312401 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202312401",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202312401",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/idm2.70024",
+      "citation": "Interdisciplinary Materials, 4(6), 812-849 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/idm2.70024",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/smll.202507292",
+      "citation": "Small, 21(42), e07292 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202507292",
+      "supporting_source": "https://api.crossref.org/works/10.1002/smll.202507292",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acsenergylett.5c02563",
+      "citation": "ACS Energy Letters, 10(9), 4527−4534 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/doi/abs/10.1021/acsenergylett.5c02563",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acsenergylett.5c02563",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1021/acs.nanolett.5c01307",
+      "citation": "Nano Letters, 25(25), 10082-10089 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.nanolett.5c01307",
+      "supporting_source": "https://api.crossref.org/works/10.1021/acs.nanolett.5c01307",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adma.202501021",
+      "citation": "Advanced Materials, 37(35), 2501021 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.202501021",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adma.202501021",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202404193",
+      "citation": "Advanced Energy Materials, 15(12), 2404193 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://www.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202404193",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.202403247",
+      "citation": "Advanced Energy Materials, 15(1), 2403247 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/aenm.202403247",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.202403247",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/cey2.549",
+      "citation": "Carbon Energy, 6(12), e549 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/cey2.549",
+      "supporting_source": "https://api.crossref.org/works/10.1002/cey2.549",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.201900603",
+      "citation": "Advanced Energy Materials, 9(22), 1900603 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.201900603",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.201900603",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.201903605",
+      "citation": "Advanced Energy Materials, 10(7), 1903605 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.201903605",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.201903605",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202424880",
+      "citation": "Advanced Functional Materials, 35(27), 2424880 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202424880",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202424880",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/batt.202200486",
+      "citation": "Batteries & Supercaps, 6(3), e202200486 (2023)",
+      "checked_at": "2027-01-01",
+      "source": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/batt.202200486",
+      "supporting_source": "https://api.crossref.org/works/10.1002/batt.202200486",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/smll.202100840",
+      "citation": "Small, 17(32), 2100840 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202100840",
+      "supporting_source": "https://api.crossref.org/works/10.1002/smll.202100840",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/adfm.202201816",
+      "citation": "Advanced Functional Materials, 32(29), 2201816 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202201816",
+      "supporting_source": "https://api.crossref.org/works/10.1002/adfm.202201816",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1002/aenm.201803346",
+      "citation": "Advanced Energy Materials, 9(15), 1803346 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.201803346",
+      "supporting_source": "https://api.crossref.org/works/10.1002/aenm.201803346",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.31613/ceramist.2022.25.1.04",
+      "citation": "Ceramist, 25(1), 76-89 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://www.ceramist.or.kr/upload/pdf/ceramist-2022-25-1-04.pdf#page=1",
+      "supporting_source": "https://api.crossref.org/works/10.31613/ceramist.2022.25.1.04",
+      "status": "Publisher official publication page or final publisher PDF verified; issue and, where needed, article number corrected."
+    },
+    {
+      "doi": "10.1039/c9ta07837a",
+      "citation": "Journal of Materials Chemistry A, 7(37), 21362-21370 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2019-f36afa168526.pdf",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA007037",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/c8ta11517f",
+      "citation": "Journal of Materials Chemistry A, 7(10), 5748-5759 (2019)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2019-5fd51a3b12dd.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/c8ta11517f",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA007010",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d0ta04847j",
+      "citation": "Journal of Materials Chemistry A, 8(27), 13776–13786 (2020)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2020-3e17da50eb94.pdf",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA008027",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d1ta02247d",
+      "citation": "Journal of Materials Chemistry A, 9(19), 11802-11811 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2021-7530ebd75dff.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d1ta02247d",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA009019",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d1ta01602d",
+      "citation": "Journal of Materials Chemistry A, 9(15), 9898–9908 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2021-ca4fac6413b3.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d1ta01602d",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA009015",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d0ee02803g",
+      "citation": "Energy & Environmental Science, 14(3), 1469-1479 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2021-93286f301557.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d0ee02803g",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/EE?issueid=EE014003",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d0ta10234b",
+      "citation": "Journal of Materials Chemistry A, 9(9), 5475-5484 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2021-bc005afa4929.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d0ta10234b",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA009009",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d0ta11000k",
+      "citation": "Journal of Materials Chemistry A, 9(1), 607-621 (2021)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2021-52961525f1ec.pdf",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA009001",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d2ta02167f",
+      "citation": "Journal of Materials Chemistry A, 10(37), 20080–20089 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2022-45ef1b19d5f7.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d2ta02167f",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA010037",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d3ta03283c",
+      "citation": "Journal of Materials Chemistry A, 11(38), 20549–20558 (2023)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2023-969b71bee549.pdf",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA011038",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d3ta06867f",
+      "citation": "Journal of Materials Chemistry A, 12(12), 7122-7131 (2024)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2024-018eeecdbaf8.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d3ta06867f",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA012012",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1039/d4ta07071b",
+      "citation": "Journal of Materials Chemistry A, 13(12), 8466-8473 (2025)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2025-d90e4223d14a.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1039/d4ta07071b",
+      "publisher_issue_link": "https://pubs.rsc.org/en/journals/journal/TA?issueid=TA013012",
+      "status": "Publisher final PDF first-page citation and embedded View Issue hyperlink verified; issue added."
+    },
+    {
+      "doi": "10.1063/5.0100108",
+      "citation": "Applied Physics Reviews, 9(4), 041405 (2022)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2022-644ca79634a0.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1063/5.0100108",
+      "status": "Publisher final PDF first-page DOI, volume, pages/year verified; issue verified against publisher-deposited Crossref metadata."
+    },
+    {
+      "doi": "10.1007/s10570-023-05325-2",
+      "citation": "Cellulose, 30(11), 7177-7191 (2023)",
+      "checked_at": "2027-01-01",
+      "source": "https://jkimbattery.com/assets/papers/2023-9d9ade17862a.pdf",
+      "supporting_source": "https://api.crossref.org/works/10.1007/s10570-023-05325-2",
+      "status": "Publisher final PDF first-page DOI, volume, pages/year verified; issue verified against publisher-deposited Crossref metadata."
     }
   ],
   "academic_service_sources": [
@@ -2243,6 +2691,92 @@
         }
       ],
       "scholar": "Direct .co.kr and .com profile requests returned HTTP 403. All-period citations 11151, h-index 56, i10-index 132 and their 2026-11-01 user-screenshot verification dates retained. Website count verified as 167 on 2026-12-01."
+    },
+    {
+      "checked_at": "2027-01-01",
+      "scope": "All 169 website entries inspected (24 current plus 145 archive); no duplicate normalized title or DOI (including known DOI mappings from publisher links). content.json publications mirror excluded. Crossref queries: 169 including title queries for entries without explicit DOI; 24 unsuccessful; title-search results were not treated as verified matches unless exact. Verified issue/article-number corrections only, with evidence in metadata_updates. No new formal assignments for 2027 Early View/accepted records.",
+      "crossref_verified": 136,
+      "crossref_unverified_dois": [
+        "10.1002/adfm.80447",
+        "10.1021/acsenergylett.6c02530",
+        "10.1002/aenm.202504664",
+        "10.1002/adfm.200900414",
+        "10.1149/2.036303jes",
+        "10.1021/ja410223j",
+        "10.1021/acsami.7b13128",
+        "10.4191/kcers.2018.55.1.08",
+        "10.1039/c9ta07837a",
+        "10.1002/aenm.202001595",
+        "10.1039/d0ta04847j",
+        "10.1002/aenm.202000521",
+        "10.1002/smtd.201900847",
+        "10.1016/j.ensm.2019.09.015",
+        "10.1021/acssuschemeng.9b04944",
+        "10.1039/d0ta11000k",
+        "10.1002/adfm.202108790",
+        "10.1016/j.ensm.2023.102952",
+        "10.1039/d3ta03283c",
+        "10.1002/aenm.202402412",
+        "10.1002/cey2.587",
+        "10.1002/idm2.70024",
+        "10.1002/aenm.202404193",
+        "10.1016/j.jpowsour.2024.235786"
+      ],
+      "unresolved_issue_records": [
+        {
+          "title": "LiFePO4 with Alluaudite crystal structure for Lithium ion Batteries",
+          "doi": "10.1039/c3ee24393a",
+          "url": "https://doi.org/10.1039/c3ee24393a",
+          "citation": "Energy & Environmental Science, 6, 830-834 (2013)",
+          "reason": "Publisher official page not accessible and final issue could not be independently verified; existing metadata retained."
+        },
+        {
+          "title": "Unexpectedly high electrochemical performances of monoclinic Na2.4V2 (PO4)3/conductive polymer composite for Na-ion batteries",
+          "doi": "10.1039/c8ta06238b",
+          "url": "https://doi.org/10.1039/c8ta06238b",
+          "citation": "Journal of Materials Chemistry A, 6, 17571-17578 (2018)",
+          "reason": "Publisher official page not accessible and final issue could not be independently verified; existing metadata retained."
+        },
+        {
+          "title": "Na0. 97KFe(SO4)2: Iron-based sulfate cathode material with outstanding cyclability and power capability for Na-ion batteries",
+          "doi": null,
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2018/ta/c8ta05854g",
+          "citation": "Journal of Materials Chemistry A, 6, 17095-17100 (2018)",
+          "reason": "Publisher official page not accessible and final issue could not be independently verified; existing metadata retained."
+        },
+        {
+          "title": "Development of P3-K0.69CrO2 as an ultra-high-performance cathode material for K-ion batteries",
+          "doi": null,
+          "url": "https://pubs.rsc.org/en/content/articlelanding/ee/2018/c8ee01365a#!divAbstract",
+          "citation": "Energy & Environmental Science, 11, 2821-2827 (2018)",
+          "reason": "Publisher official page not accessible and final issue could not be independently verified; existing metadata retained."
+        },
+        {
+          "title": "Spontaneous hybrids of graphene and carbon nanotube arrays at the liquid-gas interface for Li-ion battery anodes",
+          "doi": null,
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2018/cc/c8cc02148a",
+          "citation": "Chemical Communications, 54, 5229-5232 (2018)",
+          "reason": "Publisher official page not accessible and final issue could not be independently verified; existing metadata retained."
+        }
+      ],
+      "unresolved_accepted_titles": [
+        "Deliberately incomplete metallic coatings via facet-selective galvanic replacement for trimodal stabilization of zinc powder anodes",
+        "A Fluorine-Free Organic–Inorganic Heterostructure Binder for High-Energy Lithium-Ion Batteries Operable at 4.5 V and 60 °C with Minimized Binder Content"
+      ],
+      "publisher_rechecks": [
+        {
+          "doi": "10.1002/adfm.80447",
+          "citation": "Advanced Functional Materials, e80447 (2027, Early View)",
+          "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80447",
+          "status": "Wiley Early View e80447; first published 2026-12-24, no formal issue assigned. Existing provisional website year 2027 retained."
+        }
+      ],
+      "scholar": "Exact profile returned HTTP 403 automated-query denial on direct browser view. User-confirmed All values 11288, 56, 135 dated 2026-12-01 retained. Website count verified as 169 on 2027-01-01.",
+      "journal_metrics_release": {
+        "latest_metric_year": 2025,
+        "source": "https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808238546705-2026",
+        "status": "Official 2026 JCR release on June 17, 2026 provides 2025 data; 2026 data is due in the 2027 release. No release of 2026 data verified as of January 1, 2027; retain provisional 2025 metrics for 2027 publications."
+      }
     }
   ]
 }

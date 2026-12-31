@@ -4,10 +4,10 @@
   "h_index": 56,
   "i10_index": 135,
   "checked_at": "2026-12-01",
-  "publications_checked_at": "2026-12-24",
+  "publications_checked_at": "2027-01-01",
   "i10_index_checked_at": "2026-12-01",
   "source": "https://scholar.google.co.kr/citations?user=bTPbWeIAAAAJ&hl=en",
-  "verification": "Citations, h-index, and i10-index: All-period values from the Google Scholar screenshot supplied and confirmed as current by the user on 2026-12-01. Publication count: 169 unique website records (publications.json plus content.json publication_archive), counted on 2026-12-24 after adding the publisher-confirmed accepted Advanced Materials article.",
+  "verification": "Citations, h-index, and i10-index: All-period values from the Google Scholar screenshot supplied and confirmed as current by the user on 2026-12-01. Reverification attempted on 2027-01-01, but the exact profile returned an automated-query denial (HTTP 403); all three values and verification dates retained. Publication count: 169 unique website records (publications.json plus content.json publication_archive), counted on 2027-01-01 with no normalized DOI or title duplicates.",
   "i10_index_verification": "All-period i10-index from the Google Scholar screenshot supplied and confirmed as current by the user on 2026-12-01.",
   "publications_source": "Website publication list: publications.json plus content.json publication_archive. Display count is recalculated from these records on each build."
 }
